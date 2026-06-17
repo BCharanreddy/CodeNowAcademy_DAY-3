@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK 1</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        body{
+            padding: 5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+        main{
+            display: flex;
+            justify-content: center;
+            margin: 2% 5%;
+            gap: 20px;
+        }
+        main div{
+            padding: 4% 7%;
+            height: 300px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 0 2px black;
+            display: flex;
+            flex-direction: column;
+            gap: 45px;
+        }
+        button{
+            background-color: rgba(0,0,255,0.9);
+            border: none;
+            padding: 9% 12%;
+            color: white;
+            cursor: pointer;
+            border-radius: 7%;
+        }
+        h2{
+            color: blue;
+        }
+        main div:hover{
+            border: 2px solid blue;
+            transform: scale(1.05);
+        }
+        section{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Choose Your Plan </h1>
+    <main>
+        <div>
+            <h2>Basic</h2>
+            <h1>$999</h1>
+            <section>
+                <p>HTML Basics</p>
+                <p>CSS Basics</p>
+                <p>Email Support</p>
+            </section>
+            
+            <button>Choose</button>
+        </div>
+        <div>
+            <h2>Pro</h2>
+            <h1>$1999</h1>
+            <section>
+
+            
+            <p>HTML + CSS</p>
+            <p>Responsive Design</p>
+            <p>Live Projects</p>
+            </section>
+            <button>Choose</button>
+        </div>
+        <div>
+            <h2>Advanced</h2>
+            <h1>$2999</h1>
+            <section>
+            <p>CSS Grid</p>
+            <p>Flexbox</p>
+            <p>Portifolio Projects</p>
+        </section>
+            <button>Choose</button>
+        </div>
+    </main>
+</body>
+</html>

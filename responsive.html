@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            /* padding: 2% 5%; */
+            display: flex;
+            flex-direction: column;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            padding: 1% 7%;
+        }
+        h2{
+            color: blue;
+            margin-bottom: 2vh;
+        }
+        nav{
+            display: flex;
+            /* justify-content: space-; */
+            gap: 4vw;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        main{
+            padding: 6% 7% 2%;
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            background-color:whitesmoke;
+        }
+        section{
+            display: flex;
+            flex-direction: column;
+            gap: 3vh;
+        }
+        section h1{
+            font-size: 5rem;
+        }
+        section p{
+            font-size: 2rem;
+        }
+        section button{
+            
+            width: 26%;
+            height: 5vh;
+            text-align: center;
+            color: white;
+            background-color: blue;
+            border: none;
+            border-radius: 7px;
+        }
+        .cont{
+            padding: 5%;
+        }
+        .card{
+            background-color: white;
+            padding: 5%;
+            border-radius: 7PX;
+            box-shadow: 1px 2px 4px black;
+        }
+        ul{
+            line-height: 4vh;
+        }
+        .courses{
+            padding: 3% 7% 2%;
+            display: flex;
+            justify-content: space-between;
+        }
+        .courses div{
+            /* border: 1px solid black; */
+            padding: 2%;
+            /* background-color: red; */
+            box-shadow: 1px 2px 4px black;
+            border-radius: 10px;
+        }
+        .courses h1{
+            color: blue;
+            font-size: 2rem;
+            margin-bottom: 4%;
+        }
+        .courses p{
+            font-size: 1.6rem;
+        }
+        @media(max-width:768px){
+            main{
+                display: flex;
+                flex-direction: column;
+            }
+            section{
+                text-align: center;
+                align-items: center;
+            }
+            section h1{
+                font-size: 3rem;
+            }
+            section p{
+                font-size: 1.4rem;
+            }
+            .courses{
+                flex-direction: column;
+            }
+            .courses div{
+                margin-bottom: 1vh;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h2>EduLearn</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Learn Web Design Easily</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum fuga unde molestias natus placeat nam!</p>
+            <button>Strat Learning</button>
+        </section>
+        <div class="cont" >
+            <div class="card">
+                <h2>What You Learn</h2>
+                <ul>
+                    <li>Responsive Layouts</li>
+                    <li>CSS Flexbox</li>
+                    <li>CSS Grid</li>
+                    <li>Modern UI Design</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <div class="courses">
+        <div >
+            <h1>HTML Basics</h1>
+            <p>Learn page structureand semantic tags</p>
+        </div>
+        <div>
+            <h1>CSS Styling</h1>
+            <p>Style text,colors,spacing and layout</p>
+        </div>
+        <div>
+            <h1>Responsive Design</h1>
+            <p>Make Website mobile friendly</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            height: 100vh;
+            /* width: ; */
+            display: grid;
+            grid-template-columns: 1fr 5fr;
+            background-color: whitesmoke;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        aside{
+            padding: 10%;
+            background-color: black;
+            color: white;
+        }
+        aside h1,li{
+            margin: 7% 6% 15% 4%;
+        }
+        li{
+            list-style: none;
+
+        }
+        li:hover{
+            cursor: pointer;
+            color: yellow;
+        }
+        li:first-child{
+            color: blue;
+        }
+        main{
+            padding: 1%;
+            display: flex;
+            flex-direction: column;
+            gap: 3%;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            padding: 1%;
+            text-align: center;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 3px rgb(117, 110, 110);
+        }
+        .report{
+            display: flex;
+            justify-content: space-between;
+        }
+        .report h1{
+            color: blue;
+        }
+        .report div{
+            padding: 1%;
+            width: 21%;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 3px rgb(117, 110, 110);
+        }
+        section{
+            display: flex;
+            justify-content: space-between;
+        }
+        .enrollments,.notice{
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 3px rgb(117, 110, 110);
+            padding: 1%;
+        }
+        .enrollments{
+            width: 60%;
+        }
+        .notice{
+            width: 32%;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        table{
+            padding: 1vh;
+            width: 100%;
+            line-height: 5vh;
+            
+        }
+        td,th{
+            text-align: left;
+            margin: 1vh;
+            border-bottom: 1px solid rgba(182, 179, 179,0.3);
+        }
+        @media(max-width:768px){
+            body{
+                grid-template-columns: 25vw 75vw;
+            }
+            .report{
+                flex-direction: column;
+
+            }
+            .report div{
+                width: 95%;
+            }
+            section{
+                flex-direction: column;
+            }
+            .enrollments,.notice{
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+     <aside>
+        <h1>Admin Panel</h1>
+        <ul>
+            <li>Dashboard</li>
+            <li>Students</li>
+            <li>Courses</li>
+            <li>Reports</li>
+            <li>Settings</li>
+        </ul>
+     </aside>
+    <main>
+        <header>
+            <h1>Dashboard</h1>
+            <p>Welcome,Admin</p>
+        </header>
+        <div class="report">
+            <div>
+                <h3>Total Students</h3>
+                 <h1>1,250</h1>
+            </div>
+            <div>
+                <h3>Courses</h3>
+                <h1>24</h1>
+            </div>
+            <div>
+                <h3>Revenue</h3>
+                <h1>$85k</h1>
+            </div>
+            <div>
+                <h3>Pending Tasks</h3>
+                <h1>18</h1>
+            </div>
+        </div>
+        <section>
+            <div class="enrollments">
+                <h3>Recent enrollments</h3>
+                <table cellspacing="0">
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Status</th>
+                    </tr>
+                    
+                    <tr>
+                        <td>Ravi</td>
+                        <td>CSS</td>
+                        <td>Active</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Priya</td>
+                        <td>HTML</td>
+                        <td>Active</td>
+                    </tr>
+                   
+                    <tr>
+                        <td>Kiran</td>
+                        <td>JavaScript</td>
+                        <td>Pending</td>
+                    </tr>
+                    <tr></tr>
+                </table>
+            </div>
+            <div class="notice">
+                <h3>Notice</h3>
+                <article>
+                    <p>Next live session is scheduled for<br>
+                        CSS Flexbox and Grid practice</p>
+                </article>
+                
+            </div>
+        </section>
+    </main>
+</body>
+</html>
